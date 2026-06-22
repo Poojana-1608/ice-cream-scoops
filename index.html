@@ -1,0 +1,306 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Ice Cream Scoops | Best Chocolate, Strawberry & Butterscotch Ice Cream</title>
+
+  <meta name="description"
+    content="Enjoy delicious handcrafted ice creams including Chocolate, Strawberry, and Butterscotch flavors. Fresh ingredients, premium taste, and delightful scoops for every occasion.">
+
+  <meta name="keywords"
+    content="ice cream, chocolate ice cream, strawberry ice cream, butterscotch ice cream, dessert, handcrafted ice cream">
+
+  <meta name="author" content="Poojana">
+
+  <!-- Open Graph SEO -->
+  <meta property="og:title" content="Ice Cream Scoops">
+  <meta property="og:description"
+    content="Explore our handcrafted ice cream flavors made with premium ingredients.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-image: url('background.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-color: #ffe0e6;
+      font-family: 'Roboto', sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .navbar {
+      background-color: #fff;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: #d82b68;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      border-radius: 5px;
+    }
+
+    .navbar a:hover {
+      background-color: #d82b68;
+      color: white;
+    }
+
+    h1, h2 {
+      font-family: 'Pacifico', cursive;
+      color: #d82b68;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 2.8em;
+    }
+
+    h2 {
+      margin-top: 60px;
+      font-size: 2.2em;
+      color: #a32050;
+    }
+
+    .content {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .image-box {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      width: 220px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .image-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .image-box img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #f8a0c4;
+    }
+
+    .image-box p {
+      font-weight: bold;
+      color: #6a053c;
+      margin-top: 15px;
+    }
+
+    .section-box {
+      background: white;
+      padding: 40px;
+      margin-top: 20px;
+      border-radius: 15px;
+      text-align: left;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .contact-form button {
+      margin-top: 20px;
+      background: #d82b68;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .contact-form button:hover {
+      background: #a32050;
+    }
+
+    .footer {
+      background-color: #d82b68;
+      color: white;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      .image-row {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#flavors">Flavors</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home -->
+  <div class="content" id="home">
+
+    <h1>Welcome to the Flavorful World of Scoops!</h1>
+
+    <p>
+      Indulge in our delightful range of handcrafted ice creams made with
+      premium ingredients. From rich chocolate to refreshing strawberry and
+      crunchy butterscotch, we offer flavors that bring joy to every scoop.
+    </p>
+
+    <!-- Flavors -->
+    <h2 id="flavors">Our Delicious Flavors</h2>
+
+    <div class="image-row">
+
+      <div class="image-box">
+        <img src="butter.jpeg/butter.jpeg" alt="Butterscotch Ice Cream">
+        <p>Butterscotch</p>
+      </div>
+
+      <div class="image-box">
+       <img src="choco.jpeg/choco.jpeg" alt="Chocolate Ice Cream">
+        <p>Chocolate</p>
+      </div>
+
+      <div class="image-box">
+        <img src="strawberry.jpeg/strawberry.jpeg" alt="Strawberry Ice Cream">
+
+        <p>Strawberry</p>
+      </div>
+
+    </div>
+    
+
+    <!-- About -->
+    <h2 id="about">About Us</h2>
+
+    <div class="section-box">
+      <p>
+        At Ice Cream Scoops, we believe every scoop should be a memorable
+        experience. We use fresh ingredients, unique recipes, and a passion
+        for creating delicious desserts. Whether you love classic flavors or
+        want to try something new, our handcrafted ice creams are made to
+        satisfy every sweet craving.
+      </p>
+    </div>
+
+    <!-- Contact -->
+    <h2 id="contact">Contact Us</h2>
+
+    <div class="section-box">
+
+      <p>
+        Have a question or feedback? Fill out the form below and we'll get
+        back to you soon.
+      </p>
+
+      <form class="contact-form">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required>
+
+        <label for="place">Where are you from?</label>
+        <input type="text" id="place" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" required>
+
+        <label for="phone">Phone Number</label>
+        <input
+          type="tel"
+          id="phone"
+          pattern="[0-9]{10}"
+          placeholder="Enter 10-digit mobile number"
+          required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Ice Cream Scoops. All Rights Reserved.</p>
+    <p>Serving delicious handcrafted ice creams with premium quality ingredients.</p>
+    <p>Email: info@icecreamscoops.com</p>
+  </footer>
+
+</body>
+</html>
+```
